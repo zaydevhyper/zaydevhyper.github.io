@@ -1,0 +1,14 @@
+[
+  {
+    "id": "contoh",
+    "name": "Aplikasi Contoh",
+    "developer": "ZayDevHyper",
+    "category": "Tools",
+    "version": "1.0",
+    "size": "12 MB",
+    "description": "Ini aplikasi contoh. Ganti dengan data aplikasi Anda.\nBaris baru juga didukung.",
+    "icon": "icons/contoh.png",
+    "screenshots": [],
+    "apk": "https://github.com/zaydevhyper/zaydevhyper.github.io/releases/download/contoh-1.0/contoh.apk"
+  }
+]
